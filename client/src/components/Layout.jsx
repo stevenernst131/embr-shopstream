@@ -21,7 +21,7 @@ export default function Layout({ currentPage, onNavigate, onSearch, collapsed, o
       <aside className={`sidebar${collapsed ? ' collapsed' : ''}`}>
         <div className="brand">
           <div className="brand-icon">S</div>
-          <span className="brand-text">ShopStream</span>
+          <span className="brand-text">ShopStream (CLI Test)</span>
         </div>
         <nav className="nav">
           {NAV_ITEMS.map((item) => (
@@ -53,6 +53,9 @@ export default function Layout({ currentPage, onNavigate, onSearch, collapsed, o
         <div className="content">
           {children}
         </div>
+        <footer style={{ textAlign: 'center', padding: '12px', color: 'var(--text-muted)', fontSize: '12px', borderTop: '1px solid var(--border)' }}>
+          🚀 Deployed via Embr CLI — Branch Test Environment
+        </footer>
       </div>
     </div>
   );
