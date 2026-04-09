@@ -53,6 +53,9 @@ export default function Layout({ currentPage, onNavigate, onSearch, collapsed, o
         <div className="content">
           {children}
         </div>
+        <footer style={{ padding: '12px 24px', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.85rem', borderTop: '1px solid var(--border)' }}>
+          ShopStream v2.0 — Branch Test Build 🚀
+        </footer>
       </div>
     </div>
   );
